@@ -21,6 +21,8 @@ export type Project = {
   imageAlt?: string;
 };
 
+const monsieurRUrl = "https://www.loeil-de-monsieur-r.fr/";
+
 export const services: Service[] = [
   {
     id: "photographie",
@@ -28,7 +30,7 @@ export const services: Service[] = [
     tagline: "L’instant, capturé avec élégance",
     description:
       "Reportages sensibles et direction artistique pour immortaliser votre journée — des préparatifs jusqu’à la dernière danse.",
-    href: "https://www.loeil_de_monsieur_r.fr",
+    href: monsieurRUrl,
   },
   {
     id: "danse",
@@ -83,7 +85,7 @@ export const projects: Project[] = [
     category: "Site vitrine",
     description:
       "Identité et site pour la photographie de mariage — mise en avant du reportage, de l’ambiance et d’un parcours de contact clair.",
-    href: "https://www.loeil_de_monsieur_r.fr",
+    href: monsieurRUrl,
     stack: "Next.js · Design sur mesure",
     image: "/projects/monsieur-r.webp",
     imageAlt: "Site L’Œil de Monsieur R — portfolio photographe de mariage",

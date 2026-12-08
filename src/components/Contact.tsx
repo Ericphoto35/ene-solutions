@@ -172,17 +172,17 @@ export function Contact() {
               type="submit"
               className="rounded-sm bg-copper px-6 py-3.5 text-sm font-semibold tracking-wide text-ink transition-colors hover:bg-copper-bright"
             >
-              Envoyer le message
+              Ouvrir ma messagerie
             </button>
             {submitted && (
               <p className="text-sm text-mist-muted" role="status">
-                Ouverture de votre client mail…
+                Si le brouillon s’est ouvert, envoyez-le depuis votre messagerie.
               </p>
             )}
           </div>
           <p className="text-sm leading-relaxed text-mist-muted">
-            Les informations transmises via ce formulaire sont utilisées par ENE
-            Solutions afin de répondre à votre demande. Pour en savoir plus sur
+            Le formulaire prépare un brouillon dans votre messagerie. ENE Solutions
+            reçoit votre demande uniquement si vous envoyez ce brouillon. Pour en savoir plus sur
             l&apos;utilisation de vos données et l&apos;exercice de vos droits,
             consultez notre{" "}
             <Link
